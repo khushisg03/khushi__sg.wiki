@@ -4,8 +4,5 @@
 # Nationality : Indian
 # Religion : Jain 
 # Blood Group : AB+
-# Educational Qualification : 12th(2021-2022)| Prerana PU College ,Belgaum | 
-                              BE 1st year |KLE Technology University, Belgaum |  
-
-
+# Educational Qualification : 12th(2021-2022)| Prerana PU College ,Belgaum |BE 1st year |KLE Technology University, Belgaum |  
 # Hobbies : Charcoal Sketching, painting, Crafting.   
